@@ -463,6 +463,7 @@ Grafana
 Grafonnet
 gravatar
 Grayson
+Groq
 Grype
 GUIs
 Gzip
@@ -753,6 +754,7 @@ packfile
 packfiles
 Packwerk
 paginator
+Pandoc
 parallelization
 parallelizations
 parsable
