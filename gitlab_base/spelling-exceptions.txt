@@ -138,12 +138,14 @@ camelCased
 Camo
 canonicalization
 canonicalized
+Caproni
 captcha
 CAPTCHAs
 Capybara
 Casdoor
 Ccache
 CDNs
+cdxgen
 CE
 CentOS
 Ceph
@@ -311,6 +313,7 @@ discoverability
 dismissable
 Disqus
 distroless
+Distroless
 Divio
 DLE
 DNs
@@ -453,11 +456,13 @@ Goldmark
 golint
 Gollum
 Google
+goose
 goroutine
 goroutines
 Gosec
 govet
 GPUs
+gqlgen
 Gradle
 Grafana
 Grafonnet
@@ -713,6 +718,7 @@ nosniff
 noteable
 noteables
 npm
+npx
 NTFSSecurity
 NuGet
 nullability
@@ -830,6 +836,7 @@ Prometheus
 ProseMirror
 protobuf
 protobufs
+protovalidate
 proxied
 proxies
 proxyable
@@ -956,6 +963,7 @@ runbooks
 runit
 runtime
 runtimes
+safeopen
 Salesforce
 sandboxing
 sanitization
@@ -1007,6 +1015,7 @@ Slack
 Slackbot
 SLAs
 SLIs
+slog
 Slony
 SLOs
 smartcard
@@ -1031,6 +1040,7 @@ spidering
 Splunk
 SpotBugs
 Squarespace
+squawk
 SREs
 SSDs
 SSGs
@@ -1104,6 +1114,7 @@ SVGs
 swappiness
 swimlane
 swimlanes
+Syft
 syncable
 syntaxes
 Sysbench
