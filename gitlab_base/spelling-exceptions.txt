@@ -564,6 +564,7 @@ kaniko
 Karma
 Kata
 KCachegrind
+Keela
 keepalive
 Kerberos
 KEV
@@ -945,6 +946,7 @@ rollouts
 Roslynator
 routable
 RPCs
+Rspack
 RSpec
 rsync
 rsynced
